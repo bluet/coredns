@@ -1,0 +1,18 @@
+plugin/dnssec/README.md
+  h_093079bc0942b8 17-23
+plugin/dnssec/black_lies.go
+  h_093079bc0942b8 29,38,50-53,56-57,60-62,64,66-69,72
+plugin/dnssec/black_lies_bitmap_test.go
+  h_093079bc0942b8 59-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3b54b2494d833b1e1cb01351d5ca5c5005036260",
+  "prompts": {},
+  "humans": {
+    "h_093079bc0942b8": {
+      "author": "BlueT - Matthew Lien - 練喆明 <BlueT@BlueT.org>"
+    }
+  }
+}
